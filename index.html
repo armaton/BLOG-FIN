@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Finance Tracker</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Paystack -->
+  <script src="https://js.paystack.co/v1/inline.js"></script>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="blog.html">Blog</a>
+  <a href="invest.html">Invest</a>
+</nav>
+
+<h1>Finance Tracker</h1>
+
+<div class="balance">
+  Balance: KES <span id="balance">0</span>
+</div>
+
+<div class="form-group">
+  <input type="text" id="description" placeholder="Description">
+</div>
+
+<div class="form-group">
+  <input type="number" id="amount" placeholder="Amount (KES)">
+</div>
+
+<div class="form-group">
+  <select id="type">
+    <option value="income">Income</option>
+    <option value="expense">Expense</option>
+  </select>
+</div>
+
+<!-- Finance Tracker Button -->
+<button id="addTransactionBtn">Add Transaction</button>
+
+<hr>
+
+<h2>Premium Subscription</h2>
+<p>Subscribe via Paystack using M-Pesa to unlock blog & investment pages</p>
+
+<!-- Paystack M-Pesa Button -->
+<button id="payButton">Subscribe via Paystack (M-Pesa)</button>
+
+<div class="transactions" id="transactions"></div>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
+

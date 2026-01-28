@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Investments</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="blog.html">Blog</a>
+  <a href="invest.html">Invest</a>
+</nav>
+
+<h1>Investment Recommendations</h1>
+
+<div id="investContent"></div>
+
+<script>
+  const subscribed = localStorage.getItem('subscribed');
+
+  if (!subscribed) {
+    document.getElementById('investContent').innerHTML = `
+      <p>Subscribe to access investment recommendations.</p>
+      <a href="index.html">Subscribe now</a>
+    `;
+  } else {
+    document.getElementById('investContent').innerHTML = `
+      <ul>
+        <li>📈 Government Bonds – Low risk</li>
+        <li>🏦 Money Market Funds</li>
+        <li>📊 Blue-chip Stocks</li>
+        <li>💻 Tech ETFs</li>
+      </ul>
+    `;
+  }
+</script>
+
+</body>
+</html>

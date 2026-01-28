@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Finance Blog</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a href="index.html">Dashboard</a>
+  <a href="blog.html">Blog</a>
+  <a href="invest.html">Invest</a>
+</nav>
+
+<h1>Finance Blog</h1>
+
+<div id="blogContent"></div>
+
+<script>
+  const subscribed = localStorage.getItem('subscribed');
+
+  if (!subscribed) {
+    document.getElementById('blogContent').innerHTML = `
+      <p>You must subscribe to read our blog.</p>
+      <a href="index.html">Subscribe now</a>
+    `;
+  } else {
+    document.getElementById('blogContent').innerHTML = `
+      <h3>Saving Tips 2026</h3>
+      <p>Track expenses, automate savings, and invest early.</p>
+
+      <h3>Budgeting Tips</h3>
+      <p>Follow the 50/30/20 rule for sustainable growth.</p>
+    `;
+  }
+</script>
+
+</body>
+</html>
